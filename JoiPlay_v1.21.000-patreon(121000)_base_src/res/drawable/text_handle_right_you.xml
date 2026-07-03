@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:src="@drawable/text_handle_right"
+    android:tint="?youPrimaryColor"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

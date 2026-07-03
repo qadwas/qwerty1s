@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:id="@id/card_catalog_big_home_item_container"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/_72sdp"
+    android:layout_margin="@dimen/_2sdp"
+    app:cardBackgroundColor="?youBackgroundColor"
+    app:cardCornerRadius="@dimen/_6sdp"
+    style="@style/Widget.Material3.CardView.Elevated"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/card_catalog_list_item_icon"
+            android:layout_width="@dimen/_64sdp"
+            android:layout_height="@dimen/_64sdp"
+            android:layout_margin="@dimen/_4sdp"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0.0dip"
+            android:layout_height="0.0dip"
+            android:layout_marginLeft="@dimen/_8sdp"
+            android:layout_marginRight="@dimen/_8sdp"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/card_catalog_list_item_icon"
+            app:layout_constraintTop_toTopOf="parent">
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_12sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:ellipsize="end"
+                android:id="@id/card_catalog_list_item_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_2sdp"
+                android:singleLine="true"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_10sdp"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_catalog_list_item_version"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2.0dip"
+                android:maxLines="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_catalog_list_item_title" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_10sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_catalog_list_item_developer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2.0dip"
+                android:maxLines="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_catalog_list_item_version" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_8sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_catalog_list_item_prefixes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2.0dip"
+                android:maxLines="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_catalog_list_item_developer" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/game_menu_patch"
+        android:title="@string/patch"
+        android:titleCondensed="This is condensed title"
+        android:contentDescription="This is contentDescription"
+        android:tooltipText="This is tooltip text" />
+    <item
+        android:id="@id/game_menu_export"
+        android:title="@string/export" />
+    <item
+        android:id="@id/game_menu_edit"
+        android:title="@string/edit" />
+    <item
+        android:id="@id/game_menu_delete"
+        android:title="@string/delete" />
+    <item
+        android:id="@id/game_menu_shortcut"
+        android:title="@string/create_shortcut" />
+    <item
+        android:id="@id/game_menu_open_folder"
+        android:title="@string/open_game_folder" />
+    <item
+        android:id="@id/game_menu_about"
+        android:title="@string/about" />
+    <item
+        android:id="@id/game_menu_cancel"
+        android:title="@string/cancel" />
+</menu>

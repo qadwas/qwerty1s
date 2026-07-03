@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textview.MaterialTextView
+        android:textColor="?youOnBackgroundColor"
+        android:id="@id/dialogProgressText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_6sdp"
+        android:text="@string/extracting"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@id/dialogProgressBar"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_6sdp"
+        android:max="100"
+        android:indeterminate="true"
+        android:layout_below="@id/dialogProgressText"
+        android:layout_centerHorizontal="true"
+        app:indicatorColor="?youPrimaryColor"
+        app:trackColor="?youSurfaceVariantColor"
+        app:trackCornerRadius="@dimen/_4sdp" />
+</RelativeLayout>

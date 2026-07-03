@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/_42sdp"
+    android:layout_margin="@dimen/_3sdp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_42sdp"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="?youSurfaceVariantColor"
+        app:cardCornerRadius="@dimen/_3sdp">
+        <LinearLayout
+            android:layout_gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_gravity="center_vertical"
+                android:id="@id/cardFileIconView"
+                android:layout_width="@dimen/_32sdp"
+                android:layout_height="@dimen/_32sdp"
+                android:scaleType="fitCenter"
+                android:tint="?youSecondaryColor"
+                android:layout_marginStart="@dimen/_6sdp"
+                app:tint="?youSecondaryColor" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_11sdp"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:layout_gravity="center_vertical"
+                android:id="@id/cardFileNameView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/catalog_main_layout"
+    android:background="?youBackgroundColor"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@id/catalog_toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        android:elevation="0.0dip"
+        app:elevation="0.0dip"
+        app:title="@string/catalog_toolbar_title_main"
+        style="@style/YouTheme.MaterialToolbar" />
+    <RelativeLayout
+        android:background="?youBackgroundColor"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="?actionBarSize"
+        android:layout_centerHorizontal="true">
+        <androidx.fragment.app.FragmentContainerView
+            android:name="androidx.navigation.fragment.NavHostFragment"
+            android:id="@id/catalog_fragment_host"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_centerHorizontal="true"
+            app:defaultNavHost="true"
+            app:navGraph="@navigation/catalog_nav_graph" />
+    </RelativeLayout>
+</RelativeLayout>

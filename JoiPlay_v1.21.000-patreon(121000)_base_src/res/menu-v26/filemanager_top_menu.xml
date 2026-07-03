@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/import_file"
+        android:id="@id/fileManagerImport"
+        android:title="@string/import_file"
+        android:iconTint="?youOnPrimaryColor"
+        app:showAsAction="ifRoom" />
+    <item
+        android:icon="@drawable/new_folder"
+        android:id="@id/fileManagerNewFolder"
+        android:title="@string/new_folder"
+        android:iconTint="?youOnPrimaryColor"
+        app:showAsAction="ifRoom" />
+    <item
+        android:icon="@drawable/sign_out"
+        android:id="@id/fileManagerClose"
+        android:title="@string/close"
+        android:iconTint="?youOnPrimaryColor"
+        app:showAsAction="ifRoom" />
+</menu>

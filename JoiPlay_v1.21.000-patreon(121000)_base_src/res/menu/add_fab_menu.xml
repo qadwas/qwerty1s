@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/add_fab_add_game"
+        android:title="@string/install_game" />
+    <item
+        android:id="@id/add_fab_install_package"
+        android:title="@string/install_package" />
+    <item
+        android:id="@id/add_fab_import_rga"
+        android:title="@string/import_game" />
+</menu>

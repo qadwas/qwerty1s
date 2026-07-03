@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/game_menu_mvmz_patch"
+        android:title="@string/patch" />
+    <item
+        android:id="@id/game_menu_mvmz_export"
+        android:title="@string/export" />
+    <item
+        android:id="@id/game_menu_mvmz_decrypt"
+        android:title="@string/decrypt" />
+    <item
+        android:id="@id/game_menu_mvmz_plugins"
+        android:title="@string/edit_plugins" />
+    <item
+        android:id="@id/game_menu_mvmz_edit"
+        android:title="@string/edit" />
+    <item
+        android:id="@id/game_menu_mvmz_delete"
+        android:title="@string/delete" />
+    <item
+        android:id="@id/game_menu_mvmz_shortcut"
+        android:title="@string/create_shortcut" />
+    <item
+        android:id="@id/game_menu_mvmz_open_folder"
+        android:title="@string/open_game_folder" />
+    <item
+        android:id="@id/game_menu_mvmz_about"
+        android:title="@string/about" />
+    <item
+        android:id="@id/game_menu_mvmz_cancel"
+        android:title="@string/cancel" />
+</menu>

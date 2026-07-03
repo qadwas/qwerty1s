@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@id/dialog_catalog_review_review_textinput"
+        android:padding="@dimen/_8sdp"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/catalog_review"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:textSize="@dimen/_12sdp"
+            android:textColor="?youOnSurfaceColor"
+            android:id="@id/dialog_catalog_review_review_textview"
+            android:paddingLeft="@dimen/_8sdp"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_120sdp"
+            android:inputType="textPersonName|textAutoComplete" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <androidx.appcompat.widget.AppCompatRatingBar
+        android:id="@id/dialog_catalog_review_ratingbar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:numStars="5"
+        android:rating="5.0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dialog_catalog_review_review_textinput" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/dialog_catalog_review_add_button"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_8sdp"
+        android:text="@string/catalog_add_review"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dialog_catalog_review_ratingbar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

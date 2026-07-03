@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/youBackgroundColorDark"
+    android:paddingTop="@dimen/appintro_statusbar_height"
+    android:paddingBottom="@dimen/appintro2_bottombar_height"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/tosCheckBoxLay"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_48sdp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="@dimen/_20sdp"
+        android:layout_marginEnd="@dimen/_20sdp">
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@id/tosCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:textSize="@dimen/appintro_desctext_size"
+            android:textColor="@color/colorWhite"
+            android:id="@id/tosCheckBoxText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/AppIntroDefaultText" />
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/appintro_headtext_size"
+        android:id="@id/tosTitleText"
+        android:padding="@dimen/appintro_head_padding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_26sdp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        style="@style/AppIntroDefaultHeading" />
+    <ScrollView
+        android:scrollbars="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_margin="@dimen/_20sdp"
+        android:layout_above="@id/tosCheckBoxLay"
+        android:layout_below="@id/tosTitleText">
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@id/tosWebview"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_20sdp"
+            app:autoSizeTextType="uniform" />
+    </ScrollView>
+</RelativeLayout>

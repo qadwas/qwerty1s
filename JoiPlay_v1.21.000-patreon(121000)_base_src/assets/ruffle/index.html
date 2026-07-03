@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<style>
+			.center-block { top:50%; left: 50%; transform: translate3d(-50%,-50%, 0); position: absolute; }
+		</style>
+	</head>
+	<body>
+		<div class="center-block" id="container">
+		</div>
+		<script>
+			window.RufflePlayer = window.RufflePlayer || {};
+			window.addEventListener("DOMContentLoaded", () => { 
+				let ruffle = window.RufflePlayer.newest();
+				let player = ruffle.createPlayer();
+				player.style.width = (window.innerWidth*1.00).toString()+'px';
+				player.style.height = (window.innerHeight*1.01).toString()+'px';
+				player.config = { autoplay: "auto", letterbox:"on", contextMenu: false, scale: "showAll", quality: "high", logLevel:"debug"};
+				let container = document.getElementById("container");
+				container.appendChild(player);
+				player.load("SWF_FILE_PATH").then(()=>{
+					console.info("Flash file loaded successfully.")
+					if(player.fullscreenEnabled()){
+						player.enterFullscreen();
+						player.focus();
+					}
+				}).catch((e)=>{
+					console.error(`Ruffle failed to load the file: \${e}`)
+				});
+			});
+		</script>
+		<script src="ruffle.js"></script>
+	</body>
+</html>
+                

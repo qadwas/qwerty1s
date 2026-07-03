@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="catalog_prefixes">
+        <item>"Ren'Py"</item>
+        <item>RPG Maker</item>
+        <item>HTML</item>
+        <item>Flash Player</item>
+        <item>Visual Novel</item>
+        <item>Completed</item>
+    </string-array>
+    <string-array name="catalog_sort_list">
+        <item>Date, Descending</item>
+        <item>Date, Ascending</item>
+        <item>Alphabetically, Ascending</item>
+        <item>Alphabetically, Descending</item>
+        <item>Popularity, Descending</item>
+        <item>Popularity, Ascending</item>
+        <item>Rating, Descending</item>
+        <item>Rating, Ascending</item>
+    </string-array>
+    <string-array name="key_array">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>ALT_LEFT</item>
+        <item>ALT_RIGHT</item>
+        <item>SHIFT_LEFT</item>
+        <item>SHIFT_RIGHT</item>
+        <item>TAB</item>
+        <item>SPACE</item>
+        <item>ENTER</item>
+        <item>ESCAPE</item>
+        <item>DEL</item>
+        <item>PAGE_UP</item>
+        <item>PAGE_DOWN</item>
+        <item>CTRL_LEFT</item>
+        <item>CTRL_RIGHT</item>
+        <item>F1</item>
+        <item>F2</item>
+        <item>F3</item>
+        <item>F4</item>
+        <item>F5</item>
+        <item>F6</item>
+        <item>F7</item>
+        <item>F8</item>
+        <item>F9</item>
+        <item>F10</item>
+        <item>F11</item>
+        <item>F12</item>
+    </string-array>
+    <string-array name="sort_list">
+        <item>Unsorted</item>
+        <item>Alphabetically, Ascending</item>
+        <item>Alphabetically, Descending</item>
+        <item>Date, Ascending</item>
+        <item>Date, Descending</item>
+        <item>Popularity, Ascending</item>
+        <item>Popularity, Descending</item>
+    </string-array>
+    <string-array name="types">
+        <item>"Ren'Py"</item>
+        <item>RPG Maker XP</item>
+        <item>RPG Maker VX</item>
+        <item>RPG Maker VX Ace</item>
+        <item>RPG Maker MV</item>
+        <item>RPG Maker MZ</item>
+        <item>RPG Maker (mkxp-z)</item>
+        <item>HTML</item>
+        <item>TyranoBuilder</item>
+        <item>Construct</item>
+        <item>Flash</item>
+    </string-array>
+</resources>

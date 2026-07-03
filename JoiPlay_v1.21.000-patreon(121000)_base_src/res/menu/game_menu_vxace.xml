@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/game_menu_vxace_patch"
+        android:title="@string/patch" />
+    <item
+        android:id="@id/game_menu_vxace_export"
+        android:title="@string/export" />
+    <item
+        android:id="@id/game_menu_vxace_decrypt"
+        android:title="@string/decrypt" />
+    <item
+        android:id="@id/game_menu_vxace_unpack"
+        android:title="@string/unpack_repack_scripts" />
+    <item
+        android:id="@id/game_menu_vxace_edit"
+        android:title="@string/edit" />
+    <item
+        android:id="@id/game_menu_vxace_delete"
+        android:title="@string/delete" />
+    <item
+        android:id="@id/game_menu_vxace_shortcut"
+        android:title="@string/create_shortcut" />
+    <item
+        android:id="@id/game_menu_vxace_open_folder"
+        android:title="@string/open_game_folder" />
+    <item
+        android:id="@id/game_menu_vxace_about"
+        android:title="@string/about" />
+    <item
+        android:id="@id/game_menu_vxace_cancel"
+        android:title="@string/cancel" />
+</menu>

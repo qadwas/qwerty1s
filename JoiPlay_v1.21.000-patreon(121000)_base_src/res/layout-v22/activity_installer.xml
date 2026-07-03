@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/mainLay"
+    android:background="?youBackgroundColor"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_margin="@dimen/_6sdp"
+        android:layout_centerHorizontal="true">
+        <RelativeLayout
+            android:id="@id/installer_info_bar"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_margin="@dimen/_6sdp"
+            android:layout_above="@id/installer_bottom_bar"
+            android:layout_alignParentTop="true">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/installer_info_icon_imageview"
+                android:layout_width="@dimen/_96sdp"
+                android:layout_height="@dimen/_96sdp"
+                android:layout_marginLeft="@dimen/_6sdp"
+                android:layout_marginTop="@dimen/_48sdp"
+                android:layout_marginRight="@dimen/_6sdp"
+                android:scaleType="fitCenter"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginHorizontal="@dimen/_6sdp" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_16sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnBackgroundColor"
+                android:ellipsize="end"
+                android:id="@id/installer_info_title_textview"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_6sdp"
+                android:layout_marginTop="@dimen/_6sdp"
+                android:layout_marginRight="@dimen/_6sdp"
+                android:layout_below="@id/installer_info_icon_imageview"
+                android:textAlignment="center"
+                android:layout_marginHorizontal="@dimen/_6sdp" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_12sdp"
+                android:textColor="?youOnBackgroundColor"
+                android:ellipsize="end"
+                android:id="@id/installer_info_version_textview"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_6sdp"
+                android:layout_marginRight="@dimen/_6sdp"
+                android:layout_below="@id/installer_info_title_textview"
+                android:textAlignment="center"
+                android:layout_marginHorizontal="@dimen/_6sdp" />
+            <ScrollView
+                android:id="@id/installer_info_description_scrollview"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_92sdp"
+                android:layout_marginLeft="@dimen/_6sdp"
+                android:layout_marginRight="@dimen/_6sdp"
+                android:layout_below="@id/installer_info_version_textview"
+                android:layout_marginHorizontal="@dimen/_6sdp">
+                <com.google.android.material.textview.MaterialTextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="?youOnBackgroundColor"
+                    android:id="@id/installer_info_description_textview"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center" />
+            </ScrollView>
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnBackgroundColor"
+                android:id="@id/installer_message_textview"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_6sdp"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:layout_marginRight="@dimen/_6sdp"
+                android:layout_below="@id/installer_info_description_scrollview"
+                android:textAlignment="center"
+                android:layout_marginHorizontal="@dimen/_6sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/installer_bottom_bar"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_6sdp"
+            android:layout_alignParentBottom="true">
+            <com.google.android.material.button.MaterialButton
+                android:textColor="?youOnBackgroundColor"
+                android:id="@id/installer_install_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/install"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+            <com.google.android.material.button.MaterialButton
+                android:textColor="?youOnBackgroundColor"
+                android:id="@id/installer_cancel_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_6sdp"
+                android:layout_marginRight="@dimen/_6sdp"
+                android:text="@string/cancel"
+                android:layout_centerVertical="true"
+                android:layout_toStartOf="@id/installer_install_button"
+                android:layout_marginHorizontal="@dimen/_6sdp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

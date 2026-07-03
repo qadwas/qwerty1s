@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/aboutIcon"
+            android:layout_width="@dimen/_64sdp"
+            android:layout_height="@dimen/_64sdp"
+            android:src="@drawable/icon"
+            android:tint="?youPrimaryColor"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true" />
+        <com.google.android.material.textview.MaterialTextView
+            android:textSize="@dimen/_12sdp"
+            android:textColor="?youOnBackgroundColor"
+            android:id="@id/aboutTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/about_title"
+            android:layout_below="@id/aboutIcon"
+            android:layout_centerHorizontal="true" />
+        <com.google.android.material.textview.MaterialTextView
+            android:textSize="@dimen/_10sdp"
+            android:textColor="?youOnBackgroundColor"
+            android:id="@id/aboutText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_10sdp"
+            android:text="@string/about_msg"
+            android:layout_below="@id/aboutTitle"
+            android:layout_centerHorizontal="true"
+            android:textAlignment="center" />
+        <com.google.android.material.textview.MaterialTextView
+            android:textSize="@dimen/_10sdp"
+            android:textColor="?youOnBackgroundColor"
+            android:id="@id/aboutTranslationText"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_10sdp"
+            android:layout_below="@id/aboutText"
+            android:layout_centerHorizontal="true"
+            android:textAlignment="center" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/aboutButtonLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/aboutTranslationText"
+            android:layout_centerHorizontal="true">
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@id/aboutWebButton"
+                android:background="@android:color/transparent"
+                android:layout_width="@dimen/_28sdp"
+                android:layout_height="@dimen/_28sdp"
+                android:layout_margin="@dimen/_6sdp"
+                android:src="@drawable/web"
+                android:scaleType="fitXY"
+                android:tint="?youSecondaryColor" />
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@id/aboutMailButton"
+                android:background="@android:color/transparent"
+                android:layout_width="@dimen/_28sdp"
+                android:layout_height="@dimen/_28sdp"
+                android:layout_margin="@dimen/_6sdp"
+                android:src="@drawable/email"
+                android:scaleType="fitXY"
+                android:tint="?youSecondaryColor" />
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@id/aboutDiscordButton"
+                android:background="@android:color/transparent"
+                android:layout_width="@dimen/_28sdp"
+                android:layout_height="@dimen/_28sdp"
+                android:layout_margin="@dimen/_6sdp"
+                android:src="@drawable/discord"
+                android:scaleType="fitXY"
+                android:tint="?youSecondaryColor" />
+        </LinearLayout>
+        <Button
+            android:id="@id/aboutLicensesButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_20sdp"
+            android:text="@string/licenses"
+            android:layout_below="@id/aboutButtonLayout"
+            android:layout_centerHorizontal="true"
+            android:backgroundTint="?youOnBackgroundColor"
+            android:foregroundTint="?youBackgroundColor"
+            style="@style/Widget.Material3.Button" />
+    </RelativeLayout>
+</ScrollView>

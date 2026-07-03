@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:id="@id/card_catalog_big_home_item_container"
+    android:layout_width="@dimen/_180sdp"
+    android:layout_height="@dimen/_120sdp"
+    android:layout_margin="@dimen/_2sdp"
+    app:cardBackgroundColor="?youSurfaceVariantColor"
+    app:cardCornerRadius="@dimen/_6sdp"
+    style="@style/Widget.Material3.CardView.Elevated"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/card_catalog_big_home_item_screen"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/background_card_game_grid_large_text"
+            android:padding="@dimen/_4sdp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_4sdp"
+            app:layout_constraintBottom_toBottomOf="parent">
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_10sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_catalog_big_home_item_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="2" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_8sdp"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_catalog_big_home_item_developer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

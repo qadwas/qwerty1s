@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V26.Theme.AppCompat" />
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V26.Theme.AppCompat.Light" />
+    <style name="Base.Widget.AppCompat.Toolbar" parent="@style/Base.V26.Widget.AppCompat.Toolbar" />
+    <style name="Widget.Design.AppBarLayout" parent="@android:style/Widget">
+        <item name="android:background">?colorPrimary</item>
+        <item name="android:stateListAnimator">@animator/design_appbar_state_list_animator</item>
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="YouTheme.FullScreen" parent="@style/Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:listPopupWindowStyle">@style/YouTheme.PopUp</item>
+        <item name="android:popupMenuStyle">@style/YouTheme.PopUp</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/YouTheme.PopupMenuTextAppearanceLarge</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/YouTheme.PopupMenuTextAppearanceLarge</item>
+        <item name="android:alertDialogTheme">@style/YouTheme.AlertDialog</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:actionBarPopupTheme">@style/YouTheme.PopUp</item>
+        <item name="android:contextPopupMenuStyle">@style/YouTheme.PopUp</item>
+        <item name="android:defaultFocusHighlightEnabled">false</item>
+        <item name="actionBarPopupTheme">@style/YouTheme.PopUp</item>
+        <item name="actionOverflowMenuStyle">@style/YouTheme.PopUpOverflow</item>
+        <item name="alertDialogStyle">@style/YouTheme.AlertDialog</item>
+        <item name="alertDialogTheme">@style/YouTheme.AlertDialog</item>
+        <item name="backgroundColor">?youBackgroundColor</item>
+        <item name="buttonStyle">@style/YouTheme.AlertDialog.Button</item>
+        <item name="colorAccent">?youSecondaryColor</item>
+        <item name="colorBackgroundFloating">?youBackgroundColor</item>
+        <item name="colorControlActivated">?youSecondaryColor</item>
+        <item name="colorControlHighlight">?youSecondaryColor</item>
+        <item name="colorControlNormal">?youSecondaryColor</item>
+        <item name="colorOnBackground">?youOnBackgroundColor</item>
+        <item name="colorOnPrimary">?youOnPrimaryColor</item>
+        <item name="colorOnPrimaryContainer">?youOnPrimaryContainerColor</item>
+        <item name="colorOnSecondary">?youOnSecondaryColor</item>
+        <item name="colorOnSecondaryContainer">?youOnSecondaryContainerColor</item>
+        <item name="colorOnSurface">?youOnSurfaceColor</item>
+        <item name="colorOnSurfaceVariant">?youOnSurfaceVariantColor</item>
+        <item name="colorOnTertiary">?youOnTertiaryColor</item>
+        <item name="colorOnTertiaryContainer">?youOnTertiaryContainerColor</item>
+        <item name="colorOutline">?youOutlineColor</item>
+        <item name="colorPrimary">?youPrimaryColor</item>
+        <item name="colorPrimaryContainer">?youPrimaryContainerColor</item>
+        <item name="colorPrimaryDark">?youPrimaryColor</item>
+        <item name="colorSecondary">?youSecondaryColor</item>
+        <item name="colorSecondaryContainer">?youSecondaryContainerColor</item>
+        <item name="colorSurface">?youSurfaceColor</item>
+        <item name="colorSurfaceVariant">?youSurfaceVariantColor</item>
+        <item name="colorTertiary">?youTertiaryColor</item>
+        <item name="colorTertiaryContainer">?youTertiaryContainerColor</item>
+        <item name="listPopupWindowStyle">@style/YouTheme.PopUp</item>
+        <item name="md_background_color">?youBackgroundColor</item>
+        <item name="md_color_button_text">?youSecondaryColor</item>
+        <item name="md_color_content">?youOnBackgroundColor</item>
+        <item name="md_color_hint">?youOnBackgroundColor</item>
+        <item name="md_color_title">?youOnBackgroundColor</item>
+        <item name="md_corner_radius">@dimen/_16sdp</item>
+        <item name="md_ripple_color">?youSecondaryColor</item>
+        <item name="popupTheme">@style/YouTheme.PopUp</item>
+        <item name="snackbarStyle">@style/YouTheme.SnackBar</item>
+        <item name="snackbarTextViewStyle">@style/YouTheme.SnackBar.TextView</item>
+        <item name="windowActionBar">false</item>
+        <item name="youBackgroundColor">@color/youBackgroundColorDark</item>
+        <item name="youOnBackgroundColor">@color/youOnBackgroundColorDark</item>
+        <item name="youOnPrimaryColor">@color/youOnPrimaryColorDark</item>
+        <item name="youOnPrimaryContainerColor">@color/youOnPrimaryContainerColorDark</item>
+        <item name="youOnSecondaryColor">@color/youOnSecondaryColorDark</item>
+        <item name="youOnSecondaryContainerColor">@color/youOnSecondaryContainerColorDark</item>
+        <item name="youOnSurfaceColor">@color/youOnSurfaceColorDark</item>
+        <item name="youOnSurfaceVariantColor">@color/youOnSurfaceVariantColorDark</item>
+        <item name="youOnTertiaryColor">@color/youOnTertiaryColorDark</item>
+        <item name="youOnTertiaryContainerColor">@color/youOnTertiaryContainerColorDark</item>
+        <item name="youOutlineColor">@color/youOutlineColorDark</item>
+        <item name="youPrimaryColor">@color/youPrimaryColorDark</item>
+        <item name="youPrimaryContainerColor">@color/youPrimaryContainerColorDark</item>
+        <item name="youSecondaryColor">@color/youSecondaryColorDark</item>
+        <item name="youSecondaryContainerColor">@color/youSecondaryContainerColorDark</item>
+        <item name="youSurfaceColor">@color/youSurfaceColorDark</item>
+        <item name="youSurfaceVariantColor">@color/youSurfaceVariantColorDark</item>
+        <item name="youTertiaryColor">@color/youTertiaryColorDark</item>
+        <item name="youTertiaryContainerColor">@color/youTertiaryContainerColorDark</item>
+    </style>
+    <style name="Base.V26.Theme.AppCompat" parent="@style/Base.V23.Theme.AppCompat">
+        <item name="colorError">?android:colorError</item>
+    </style>
+    <style name="Base.V26.Theme.AppCompat.Light" parent="@style/Base.V23.Theme.AppCompat.Light">
+        <item name="colorError">?android:colorError</item>
+    </style>
+    <style name="Base.V26.Widget.AppCompat.Toolbar" parent="@style/Base.V7.Widget.AppCompat.Toolbar">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

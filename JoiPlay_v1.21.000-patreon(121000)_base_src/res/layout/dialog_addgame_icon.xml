@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textview.MaterialTextView
+        android:textColor="?md_color_content"
+        android:id="@id/dialog_addgame_icon_textview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_18sdp"
+        android:text="@string/joiaddgameview_icon_msg"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true" />
+    <ImageView
+        android:id="@id/dialog_addgame_icon_imageview"
+        android:layout_width="@dimen/_64sdp"
+        android:layout_height="@dimen/_64sdp"
+        android:layout_margin="@dimen/_12sdp"
+        android:scaleType="centerInside"
+        android:layout_below="@id/dialog_addgame_icon_textview"
+        android:layout_centerHorizontal="true"
+        android:contentDescription="TODO" />
+</RelativeLayout>

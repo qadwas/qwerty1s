@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_list">
+        <item>Không được sắp xếp</item>
+        <item>Theo thứ tự bảng chữ cái, Tăng dần</item>
+        <item>Theo thứ tự bảng chữ cái, Giảm dần</item>
+        <item>Ngày tháng, Tăng dần</item>
+        <item>Ngày tháng, Giảm dần</item>
+        <item>Phổ biến, Tăng dần</item>
+        <item>Phổ biến, Giảm dần</item>
+    </string-array>
+</resources>

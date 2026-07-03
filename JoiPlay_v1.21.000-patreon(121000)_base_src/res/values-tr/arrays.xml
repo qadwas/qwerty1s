@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_list">
+        <item>Sırasız</item>
+        <item>Alfabetik, Artan</item>
+        <item>Alfabetik, Azalan</item>
+        <item>Tarih, Artan</item>
+        <item>Tarih, Azalan</item>
+        <item>Popülarite, Artan</item>
+        <item>Popülarite, Azalan</item>
+    </string-array>
+</resources>

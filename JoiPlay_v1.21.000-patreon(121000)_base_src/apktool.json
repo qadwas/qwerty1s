@@ -1,0 +1,62 @@
+{
+  "apkFileName": "JoiPlay_v1.21.000-patreon(121000)_src.apk",
+  "PackageInfo": {
+    "forcedPackageId": "127",
+    "renameManifestPackage": null
+  },
+  "doNotCompress": [
+    "resources.arsc",
+    "assets/dexopt/baseline.prof",
+    "assets/dexopt/baseline.profm",
+    "jpg",
+    "png",
+    "ogg"
+  ],
+  "compressionType": false,
+  "sparseResources": false,
+  "version": "2.4.0-260519",
+  "sharedLibrary": false,
+  "VersionInfo": {
+    "versionName": "1.21.000-patreon",
+    "versionCode": "121000"
+  },
+  "UsesFramework": {
+    "ids": [1],
+    "tag": null
+  },
+  "unknownFiles": {
+    "jakarta/xml/bind/bindingschema_1_0.xsd": "8",
+    "META-INF/native-image/okhttp/okhttp/native-image.properties": "8",
+    "jakarta/xml/bind/util/Messages.properties": "8",
+    "org/commonmark/internal/util/entities.properties": "8",
+    "META-INF/FastDoubleParser-NOTICE": "8",
+    "META-INF/androidx/constraintlayout/constraintlayout-core/LICENSE.txt": "8",
+    "META-INF/androidx/annotation/annotation/LICENSE.txt": "8",
+    "META-INF/FastDoubleParser-LICENSE": "8",
+    "org/mozilla/javascript/resources/Messages_en.properties": "8",
+    "META-INF/jakarta.mailcap.default": "8",
+    "org/mozilla/javascript/resources/Messages_fr.properties": "8",
+    "jakarta/xml/bind/bindingschema_3_0.xsd": "8",
+    "org/mozilla/javascript/resources/Messages.properties": "8",
+    "org/mozilla/javascript/resources/Messages_zh_CN.properties": "8",
+    "META-INF/nanohttpd/default-mimetypes.properties": "8",
+    "META-INF/nanohttpd/mimetypes.properties": "8",
+    "jakarta/xml/bind/bindingschema_2_0.xsd": "8",
+    "DebugProbesKt.bin": "8",
+    "META-INF/version-control-info.textproto": "8",
+    "jakarta/xml/bind/helpers/Messages.properties": "8",
+    "jakarta/xml/bind/Messages.properties": "8",
+    "META-INF/thirdparty-LICENSE": "8",
+    "META-INF/jakarta.mimetypes.default": "8",
+    "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt": "8",
+    "kotlin-tooling-metadata.json": "8",
+    "META-INF/com/android/build/gradle/app-metadata.properties": "8"
+  },
+  "apkFilePath": "/data/app/~~OqQUsFKFNBxciTzbY6rriQ==/cyou.joiplay.joiplay-sHV-ooPyb0Pgjx57C8IWWw==/base.apk",
+  "compactEntries": false,
+  "isFrameworkApk": false,
+  "sdkInfo": {
+    "minSdkVersion": "21",
+    "targetSdkVersion": "36"
+  }
+}

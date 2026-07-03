@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/game_menu_renpy_patch"
+        android:title="@string/patch" />
+    <item
+        android:id="@id/game_menu_renpy_export"
+        android:title="@string/export" />
+    <item
+        android:id="@id/game_menu_renpy_unpack_archives"
+        android:title="@string/unpack_archives" />
+    <item
+        android:id="@id/game_menu_renpy_decompile_scripts"
+        android:title="@string/decompile_scripts" />
+    <item
+        android:id="@id/game_menu_renpy_edit"
+        android:title="@string/edit" />
+    <item
+        android:id="@id/game_menu_renpy_delete"
+        android:title="@string/delete" />
+    <item
+        android:id="@id/game_menu_renpy_shortcut"
+        android:title="@string/create_shortcut" />
+    <item
+        android:id="@id/game_menu_renpy_open_folder"
+        android:title="@string/open_game_folder" />
+    <item
+        android:id="@id/game_menu_renpy_about"
+        android:title="@string/about" />
+    <item
+        android:id="@id/game_menu_renpy_cancel"
+        android:title="@string/cancel" />
+</menu>

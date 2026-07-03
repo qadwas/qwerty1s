@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="youBackgroundColor">@android:color/system_neutral1_900</color>
+    <color name="youOnBackgroundColor">@android:color/system_neutral1_100</color>
+    <color name="youOnPrimaryColor">@android:color/system_accent1_800</color>
+    <color name="youOnPrimaryContainerColor">@android:color/system_accent1_100</color>
+    <color name="youOnSecondaryColor">@android:color/system_accent2_800</color>
+    <color name="youOnSecondaryContainerColor">@android:color/system_accent2_100</color>
+    <color name="youOnSurfaceColor">@android:color/system_neutral1_100</color>
+    <color name="youOnSurfaceVariantColor">@android:color/system_neutral2_200</color>
+    <color name="youOnTertiaryColor">@android:color/system_accent3_800</color>
+    <color name="youOnTertiaryContainerColor">@android:color/system_accent3_100</color>
+    <color name="youOutlineColor">@android:color/system_neutral2_400</color>
+    <color name="youPrimaryColor">@android:color/system_accent1_200</color>
+    <color name="youPrimaryContainerColor">@android:color/system_accent1_700</color>
+    <color name="youSecondaryColor">@android:color/system_accent2_200</color>
+    <color name="youSecondaryContainerColor">@android:color/system_accent2_700</color>
+    <color name="youSurfaceColor">@android:color/system_neutral1_900</color>
+    <color name="youSurfaceVariantColor">@android:color/system_neutral2_700</color>
+    <color name="youTertiaryColor">@android:color/system_accent3_200</color>
+    <color name="youTertiaryContainerColor">@android:color/system_accent3_700</color>
+    <color name="youOutlineVariant">@android:color/system_neutral2_700</color>
+</resources>

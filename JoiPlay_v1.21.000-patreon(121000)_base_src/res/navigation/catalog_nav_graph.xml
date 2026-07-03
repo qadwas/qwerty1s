@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    android:id="@id/catalog_nav_graph"
+    app:startDestination="@id/catalogLoadFragment"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment
+        android:label="CatalogHomeFragment"
+        android:name="cyou.joiplay.joiplay.fragments.CatalogHomeFragment"
+        android:id="@id/catalogHomeFragment">
+        <action
+            android:id="@id/action_catalogHomeFragment_to_catalogListFragment"
+            app:destination="@id/catalogListFragment" />
+        <action
+            android:id="@id/action_catalogHomeFragment_to_catalogGameFragment"
+            app:destination="@id/catalogGameFragment" />
+    </fragment>
+    <fragment
+        android:label="CatalogListFragment"
+        android:name="cyou.joiplay.joiplay.fragments.CatalogListFragment"
+        android:id="@id/catalogListFragment">
+        <action
+            android:id="@id/action_catalogListFragment_to_catalogGameFragment"
+            app:destination="@id/catalogGameFragment" />
+        <action
+            android:id="@id/action_catalogListFragment_to_catalogHomeFragment"
+            app:destination="@id/catalogHomeFragment" />
+        <argument
+            android:name="tag"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:label="CatalogLoadFragment"
+        android:name="cyou.joiplay.joiplay.fragments.CatalogLoadFragment"
+        android:id="@id/catalogLoadFragment">
+        <action
+            android:id="@id/action_catalogLoadFragment_to_catalogHomeFragment"
+            app:destination="@id/catalogHomeFragment"
+            app:popUpTo="@id/catalogLoadFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:label="CatalogGameFragment"
+        android:name="cyou.joiplay.joiplay.fragments.CatalogGameFragment"
+        android:id="@id/catalogGameFragment">
+        <action
+            android:id="@id/action_catalogGameFragment_to_catalogListFragment"
+            app:destination="@id/catalogListFragment" />
+        <argument
+            android:name="game"
+            app:argType="cyou.joiplay.joiplay.utilities.GameEntry" />
+        <action
+            android:id="@id/action_catalogGameFragment_to_catalogReviewsFragment"
+            app:destination="@id/catalogReviewsFragment" />
+    </fragment>
+    <fragment
+        android:label="CatalogReviewsFragment"
+        android:name="cyou.joiplay.joiplay.fragments.CatalogReviewsFragment"
+        android:id="@id/catalogReviewsFragment">
+        <action
+            android:id="@id/action_catalogReviewsFragment_to_catalogGameFragment"
+            app:destination="@id/catalogGameFragment" />
+    </fragment>
+</navigation>

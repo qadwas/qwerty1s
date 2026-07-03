@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:id="@id/card_game_container"
+    android:layout_width="@dimen/_128sdp"
+    android:layout_height="@dimen/_172sdp"
+    android:layout_margin="@dimen/_2sdp"
+    app:cardBackgroundColor="?youSurfaceVariantColor"
+    app:cardCornerRadius="@dimen/_6sdp"
+    style="@style/Widget.Material3.CardView.Elevated"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/card_game_icon"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ImageButton
+            android:id="@id/card_game_more"
+            android:background="@drawable/background_card_game_grid_large_text"
+            android:layout_width="@dimen/_12sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_margin="@dimen/_4sdp"
+            android:src="@drawable/more_vert"
+            android:scaleType="fitCenter"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="?youOnSurfaceVariantColor" />
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/background_card_game_grid_large_text"
+            android:padding="@dimen/_4sdp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_4sdp"
+            app:layout_constraintBottom_toBottomOf="parent">
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_10sdp"
+                android:textStyle="bold"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_game_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="2" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_8sdp"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_game_version"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <com.google.android.material.textview.MaterialTextView
+                android:textSize="@dimen/_8sdp"
+                android:textColor="?youOnSurfaceVariantColor"
+                android:id="@id/card_game_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

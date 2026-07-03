@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    android:id="@id/nav_graph"
+    app:startDestination="@id/launcherFragment"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <action
+        android:id="@id/action_global_launcherFragment"
+        app:destination="@id/launcherFragment" />
+    <action
+        android:id="@id/action_global_lockScreenFragment"
+        app:destination="@id/lockScreenFragment" />
+    <fragment
+        android:label="LauncherFragment"
+        android:name="cyou.joiplay.joiplay.fragments.LauncherFragment"
+        android:id="@id/launcherFragment">
+        <action
+            android:id="@id/action_launcherFragment_to_settingsFragment2"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@id/action_launcherFragment_to_lockScreenFragment"
+            app:destination="@id/lockScreenFragment">
+            <argument
+                android:name="enableSetup"
+                android:defaultValue="false"
+                app:argType="boolean" />
+        </action>
+        <action
+            android:id="@id/action_launcherFragment_to_runtimeFragment"
+            app:destination="@id/runtimeFragment" />
+    </fragment>
+    <fragment
+        android:label="SettingsFragment"
+        android:name="cyou.joiplay.joiplay.fragments.SettingsFragment"
+        android:id="@id/settingsFragment">
+        <action
+            android:id="@id/action_settingsFragment_to_launcherFragment2"
+            app:destination="@id/launcherFragment" />
+        <action
+            android:id="@id/action_settingsFragment_to_lockScreenFragment"
+            app:destination="@id/lockScreenFragment">
+            <argument
+                android:name="enableSetup"
+                android:defaultValue="true"
+                app:argType="boolean" />
+        </action>
+    </fragment>
+    <fragment
+        android:label="LockScreenFragment"
+        android:name="cyou.joiplay.joiplay.fragments.LockScreenFragment"
+        android:id="@id/lockScreenFragment">
+        <argument
+            android:name="enableSetup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <action
+            android:id="@id/action_lockScreenFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@id/action_lockScreenFragment_to_launcherFragment"
+            app:destination="@id/launcherFragment" />
+    </fragment>
+    <fragment
+        android:label="RuntimeFragment"
+        android:name="cyou.joiplay.joiplay.fragments.RuntimeFragment"
+        android:id="@id/runtimeFragment">
+        <action
+            android:id="@id/action_runtimeFragment_to_launcherFragment"
+            app:destination="@id/launcherFragment" />
+    </fragment>
+</navigation>

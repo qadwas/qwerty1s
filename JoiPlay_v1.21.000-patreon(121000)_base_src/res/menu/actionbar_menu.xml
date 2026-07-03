@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/add"
+        android:id="@id/actionbar_add"
+        android:orderInCategory="301"
+        android:title="@string/add"
+        app:showAsAction="ifRoom">
+        <menu>
+            <item
+                android:id="@id/add_fab_add_game"
+                android:title="@string/install_game" />
+            <item
+                android:id="@id/add_fab_install_package"
+                android:title="@string/install_package" />
+            <item
+                android:id="@id/add_fab_import_rga"
+                android:title="@string/import_game" />
+            <item
+                android:id="@id/add_fab_import_archive"
+                android:title="@string/actionbar_import_archive" />
+        </menu>
+    </item>
+    <item
+        android:icon="@drawable/filter"
+        android:id="@id/actionbar_filter"
+        android:orderInCategory="302"
+        android:title="@string/filter"
+        app:showAsAction="ifRoom" />
+    <item
+        android:icon="@drawable/layout"
+        android:id="@id/actionbar_layout"
+        android:orderInCategory="303"
+        android:title="@string/layout"
+        app:showAsAction="ifRoom">
+        <menu>
+            <item
+                android:id="@id/layout_grid_small"
+                android:title="@string/layout_grid_small" />
+            <item
+                android:id="@id/layout_grid_large"
+                android:title="@string/layout_grid_large" />
+            <item
+                android:id="@id/layout_list"
+                android:title="@string/layout_list" />
+            <item
+                android:id="@id/layout_disable_animation"
+                android:title="@string/layout_disable_animation"
+                android:checkable="true" />
+        </menu>
+    </item>
+    <item
+        android:id="@id/actionbar_settings"
+        android:orderInCategory="305"
+        android:title="@string/settings"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/actionbar_br"
+        android:orderInCategory="306"
+        android:title="@string/backuprestore"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/invalidate_games"
+        android:orderInCategory="307"
+        android:title="@string/invalidate_games"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/game_catalog"
+        android:orderInCategory="308"
+        android:title="@string/catalog_activity_label"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/plugins"
+        android:orderInCategory="309"
+        android:title="@string/runtimes"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/actionbar_help"
+        android:orderInCategory="308"
+        android:title="@string/help"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/actionbar_about"
+        android:orderInCategory="309"
+        android:title="@string/about"
+        app:showAsAction="never" />
+</menu>

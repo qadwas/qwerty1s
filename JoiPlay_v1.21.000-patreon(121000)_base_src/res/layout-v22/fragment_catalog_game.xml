@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    android:orientation="vertical"
+    android:background="?backgroundColor"
+    android:scrollbars="none"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:layout_marginHorizontal="@dimen/_10sdp">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/catalog_game_title_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/catalog_game_title_icon"
+                android:layout_width="@dimen/_64sdp"
+                android:layout_height="@dimen/_64sdp"
+                android:layout_margin="@dimen/_10sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/catalog_game_title_icon"
+                app:layout_constraintTop_toTopOf="parent">
+                <com.google.android.material.textview.MaterialTextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="?colorOnBackground"
+                    android:ellipsize="end"
+                    android:id="@id/catalog_game_title_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_6sdp"
+                    android:layout_marginRight="@dimen/_6sdp"
+                    android:layout_marginBottom="@dimen/_4sdp"
+                    android:singleLine="true"
+                    android:layout_marginHorizontal="@dimen/_6sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="?colorOnBackground"
+                    android:id="@id/catalog_game_title_version"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_6sdp"
+                    android:layout_marginRight="@dimen/_6sdp"
+                    android:layout_marginBottom="@dimen/_4sdp"
+                    android:layout_marginHorizontal="@dimen/_6sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/catalog_game_title_title" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textStyle="bold"
+                    android:textColor="?colorOnBackground"
+                    android:id="@id/catalog_game_title_developer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_6sdp"
+                    android:layout_marginRight="@dimen/_6sdp"
+                    android:layout_marginBottom="@dimen/_4sdp"
+                    android:layout_marginHorizontal="@dimen/_6sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/catalog_game_title_version" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="?colorOnBackground"
+                    android:id="@id/catalog_game_title_prefixes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_6sdp"
+                    android:layout_marginRight="@dimen/_6sdp"
+                    android:layout_marginBottom="@dimen/_4sdp"
+                    android:layout_marginHorizontal="@dimen/_6sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/catalog_game_title_developer" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <HorizontalScrollView
+            android:id="@id/catalog_game_tags_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_title_layout">
+            <com.google.android.material.chip.ChipGroup
+                android:id="@id/catalog_game_tags_group"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:selectionRequired="false"
+                app:singleLine="true" />
+        </HorizontalScrollView>
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/catalog_game_links_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_tags_layout" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/catalog_game_screens_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_links_layout" />
+        <com.google.android.material.textview.MaterialTextView
+            android:textSize="@dimen/_12sdp"
+            android:id="@id/catalog_game_description_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_screens_view" />
+        <com.google.android.material.card.MaterialCardView
+            android:id="@id/catalog_game_user_review_card"
+            android:padding="@dimen/_8sdp"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_64sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            app:cardBackgroundColor="?colorSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_description_view"
+            app:strokeColor="?colorSurfaceVariant">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_8sdp">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@id/catalog_game_user_review_avatar"
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:scaleType="centerInside"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:textStyle="bold"
+                    android:textColor="?colorOnSurfaceVariant"
+                    android:id="@id/catalog_game_user_review_rating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:textStyle="bold"
+                    android:textColor="?colorOnSurfaceVariant"
+                    android:id="@id/catalog_game_user_review_user"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    app:layout_constraintStart_toEndOf="@id/catalog_game_user_review_avatar"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:textColor="?colorOnSurfaceVariant"
+                    android:id="@id/catalog_game_user_review_review"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    app:layout_constraintTop_toBottomOf="@id/catalog_game_user_review_avatar" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton
+            android:textColor="?colorOnSurfaceVariant"
+            android:id="@id/catalog_game_add_review_button"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/catalog_add_review"
+            app:backgroundTint="?colorSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_user_review_card" />
+        <com.google.android.material.button.MaterialButton
+            android:textColor="?colorOnSurfaceVariant"
+            android:id="@id/catalog_game_view_reviews_button"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/catalog_view_reviews"
+            app:backgroundTint="?colorSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/catalog_game_add_review_button" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

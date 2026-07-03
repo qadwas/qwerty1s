@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.TextAppearance.AppCompat.Widget.ActionBar.Menu" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Menu" />
+    <style name="Base.TextAppearance.AppCompat.Widget.Button.Inverse" parent="@android:style/TextAppearance.Material.Widget.Button.Inverse" />
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V23.Theme.AppCompat" />
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V23.Theme.AppCompat.Light" />
+    <style name="Base.Widget.AppCompat.ActionButton.Overflow" parent="@android:style/Widget.Material.ActionButton.Overflow" />
+    <style name="Base.Widget.AppCompat.Button.Borderless.Colored" parent="@android:style/Widget.Material.Button.Borderless.Colored" />
+    <style name="Base.Widget.AppCompat.Button.Colored" parent="@android:style/Widget.Material.Button.Colored">
+        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Widget.Button.Colored</item>
+    </style>
+    <style name="Base.Widget.AppCompat.EditText" parent="@android:style/Widget.Material.EditText">
+        <item name="android:breakStrategy">simple</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="Base.Widget.AppCompat.RatingBar.Indicator" parent="@android:style/Widget.Material.RatingBar.Indicator" />
+    <style name="Base.Widget.AppCompat.RatingBar.Small" parent="@android:style/Widget.Material.RatingBar.Small" />
+    <style name="Base.Widget.AppCompat.Spinner.Underlined" parent="@android:style/Widget.Material.Spinner.Underlined" />
+    <style name="Base.Widget.AppCompat.TextView" parent="@android:style/Widget.Material.TextView">
+        <item name="android:breakStrategy">high_quality</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="CardView" parent="@style/Base.CardView">
+        <item name="cardBackgroundColor">?android:colorBackgroundFloating</item>
+    </style>
+    <style name="ThemeOverlay.Material3.AutoCompleteTextView" parent="@style/Base.ThemeOverlay.Material3.AutoCompleteTextView">
+        <item name="colorControlNormal">@color/m3_textfield_indicator_text_color</item>
+    </style>
+    <style name="ThemeOverlay.Material3.Chip" parent="">
+        <item name="colorControlNormal">@color/m3_chip_text_color</item>
+    </style>
+    <style name="ThemeOverlay.Material3.Chip.Assist" parent="">
+        <item name="colorControlNormal">@color/m3_assist_chip_icon_tint_color</item>
+    </style>
+    <style name="ThemeOverlay.Material3.TextInputEditText" parent="@style/Base.ThemeOverlay.Material3.TextInputEditText">
+        <item name="colorControlNormal">@color/m3_textfield_indicator_text_color</item>
+    </style>
+    <style name="Widget.Material3.CompoundButton.CheckBox" parent="@style/Base.Widget.Material3.CompoundButton.CheckBox">
+        <item name="android:background">@drawable/m3_selection_control_ripple</item>
+    </style>
+    <style name="Widget.Material3.CompoundButton.RadioButton" parent="@style/Base.Widget.Material3.CompoundButton.RadioButton">
+        <item name="android:background">@drawable/m3_radiobutton_ripple</item>
+    </style>
+    <style name="Widget.Material3.CompoundButton.Switch" parent="@style/Base.Widget.Material3.CompoundButton.Switch">
+        <item name="android:background">@drawable/m3_selection_control_ripple</item>
+    </style>
+    <style name="Widget.Material3.TabLayout.OnSurface" parent="@style/Base.Widget.Material3.TabLayout.OnSurface">
+        <item name="android:background">@drawable/m3_tabs_transparent_background</item>
+    </style>
+    <style name="Widget.MaterialComponents.PopupMenu.ContextMenu" parent="@style/Base.Widget.MaterialComponents.PopupMenu.ContextMenu">
+        <item name="android:popupBackground">?popupMenuBackground</item>
+        <item name="android:popupElevation">8.0dip</item>
+    </style>
+    <style name="Widget.MaterialComponents.PopupMenu.ListPopupWindow" parent="@style/Base.Widget.MaterialComponents.PopupMenu.ListPopupWindow">
+        <item name="android:popupBackground">?popupMenuBackground</item>
+        <item name="android:popupElevation">8.0dip</item>
+    </style>
+    <style name="YouTheme" parent="@style/Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">?youBackgroundColor</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:listPopupWindowStyle">@style/YouTheme.PopUp</item>
+        <item name="android:popupMenuStyle">@style/YouTheme.PopUp</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/YouTheme.PopupMenuTextAppearanceLarge</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/YouTheme.PopupMenuTextAppearanceLarge</item>
+        <item name="android:alertDialogTheme">@style/YouTheme.AlertDialog</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">?youBackgroundColor</item>
+        <item name="android:navigationBarColor">?youBackgroundColor</item>
+        <item name="android:actionBarPopupTheme">@style/YouTheme.PopUp</item>
+        <item name="actionBarPopupTheme">@style/YouTheme.PopUp</item>
+        <item name="actionOverflowMenuStyle">@style/YouTheme.PopUpOverflow</item>
+        <item name="alertDialogStyle">@style/YouTheme.AlertDialog</item>
+        <item name="alertDialogTheme">@style/YouTheme.AlertDialog</item>
+        <item name="backgroundColor">?youBackgroundColor</item>
+        <item name="colorAccent">?youSecondaryColor</item>
+        <item name="colorBackgroundFloating">?youBackgroundColor</item>
+        <item name="colorControlActivated">?youSecondaryColor</item>
+        <item name="colorControlHighlight">?youSecondaryColor</item>
+        <item name="colorControlNormal">?youSecondaryColor</item>
+        <item name="colorOnBackground">?youOnBackgroundColor</item>
+        <item name="colorOnPrimary">?youOnPrimaryColor</item>
+        <item name="colorOnPrimaryContainer">?youOnPrimaryContainerColor</item>
+        <item name="colorOnSecondary">?youOnSecondaryColor</item>
+        <item name="colorOnSecondaryContainer">?youOnSecondaryContainerColor</item>
+        <item name="colorOnSurface">?youOnSurfaceColor</item>
+        <item name="colorOnSurfaceVariant">?youOnSurfaceVariantColor</item>
+        <item name="colorOnTertiary">?youOnTertiaryColor</item>
+        <item name="colorOnTertiaryContainer">?youOnTertiaryContainerColor</item>
+        <item name="colorOutline">?youOutlineColor</item>
+        <item name="colorPrimary">?youPrimaryColor</item>
+        <item name="colorPrimaryContainer">?youPrimaryContainerColor</item>
+        <item name="colorPrimaryDark">?youPrimaryColor</item>
+        <item name="colorSecondary">?youSecondaryColor</item>
+        <item name="colorSecondaryContainer">?youSecondaryContainerColor</item>
+        <item name="colorSurface">?youSurfaceColor</item>
+        <item name="colorSurfaceVariant">?youSurfaceVariantColor</item>
+        <item name="colorTertiary">?youTertiaryColor</item>
+        <item name="colorTertiaryContainer">?youTertiaryContainerColor</item>
+        <item name="enableEdgeToEdge">true</item>
+        <item name="listPopupWindowStyle">@style/YouTheme.PopUp</item>
+        <item name="md_background_color">?youBackgroundColor</item>
+        <item name="md_color_button_text">?youSecondaryColor</item>
+        <item name="md_color_content">?youOnBackgroundColor</item>
+        <item name="md_color_hint">?youOnBackgroundColor</item>
+        <item name="md_color_title">?youOnBackgroundColor</item>
+        <item name="md_corner_radius">@dimen/_16sdp</item>
+        <item name="md_ripple_color">?youSecondaryColor</item>
+        <item name="navigationIconTint">?youOnBackgroundColor</item>
+        <item name="popupTheme">@style/YouTheme.PopUp</item>
+        <item name="snackbarStyle">@style/YouTheme.SnackBar</item>
+        <item name="snackbarTextViewStyle">@style/YouTheme.SnackBar.TextView</item>
+        <item name="statusBarBackground">?youBackgroundColor</item>
+        <item name="statusBarForeground">?youOnBackgroundColor</item>
+        <item name="windowActionBar">false</item>
+        <item name="youBackgroundColor">@color/youBackgroundColorDark</item>
+        <item name="youOnBackgroundColor">@color/youOnBackgroundColorDark</item>
+        <item name="youOnPrimaryColor">@color/youOnPrimaryColorDark</item>
+        <item name="youOnPrimaryContainerColor">@color/youOnPrimaryContainerColorDark</item>
+        <item name="youOnSecondaryColor">@color/youOnSecondaryColorDark</item>
+        <item name="youOnSecondaryContainerColor">@color/youOnSecondaryContainerColorDark</item>
+        <item name="youOnSurfaceColor">@color/youOnSurfaceColorDark</item>
+        <item name="youOnSurfaceVariantColor">@color/youOnSurfaceVariantColorDark</item>
+        <item name="youOnTertiaryColor">@color/youOnTertiaryColorDark</item>
+        <item name="youOnTertiaryContainerColor">@color/youOnTertiaryContainerColorDark</item>
+        <item name="youOutlineColor">@color/youOutlineColorDark</item>
+        <item name="youPrimaryColor">@color/youPrimaryColorDark</item>
+        <item name="youPrimaryContainerColor">@color/youPrimaryContainerColorDark</item>
+        <item name="youSecondaryColor">@color/youSecondaryColorDark</item>
+        <item name="youSecondaryContainerColor">@color/youSecondaryContainerColorDark</item>
+        <item name="youSurfaceColor">@color/youSurfaceColorDark</item>
+        <item name="youSurfaceVariantColor">@color/youSurfaceVariantColorDark</item>
+        <item name="youTertiaryColor">@color/youTertiaryColorDark</item>
+        <item name="youTertiaryContainerColor">@color/youTertiaryContainerColorDark</item>
+    </style>
+    <style name="YouTheme.Amoled" parent="@style/YouTheme">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="youBackgroundColor">@color/youBackgroundColorAmoled</item>
+        <item name="youOnBackgroundColor">@color/youOnBackgroundColorAmoled</item>
+        <item name="youOnSurfaceColor">@color/youOnSurfaceColorAmoled</item>
+        <item name="youSurfaceColor">@color/youSurfaceColorAmoled</item>
+    </style>
+    <style name="YouTheme.Dark" parent="@style/YouTheme">
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="YouTheme.Light" parent="@style/YouTheme">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="youBackgroundColor">@color/youBackgroundColorLight</item>
+        <item name="youOnBackgroundColor">@color/youOnBackgroundColorLight</item>
+        <item name="youOnPrimaryColor">@color/youOnPrimaryColorLight</item>
+        <item name="youOnPrimaryContainerColor">@color/youOnPrimaryContainerColorLight</item>
+        <item name="youOnSecondaryColor">@color/youOnSecondaryColorLight</item>
+        <item name="youOnSecondaryContainerColor">@color/youOnSecondaryContainerColorLight</item>
+        <item name="youOnSurfaceColor">@color/youOnSurfaceColorLight</item>
+        <item name="youOnSurfaceVariantColor">@color/youOnSurfaceVariantColorLight</item>
+        <item name="youOnTertiaryColor">@color/youOnTertiaryColorLight</item>
+        <item name="youOnTertiaryContainerColor">@color/youOnTertiaryContainerColorLight</item>
+        <item name="youOutlineColor">@color/youOutlineColorLight</item>
+        <item name="youPrimaryColor">@color/youPrimaryColorLight</item>
+        <item name="youPrimaryContainerColor">@color/youPrimaryContainerColorLight</item>
+        <item name="youSecondaryColor">@color/youSecondaryColorLight</item>
+        <item name="youSecondaryContainerColor">@color/youSecondaryContainerColorLight</item>
+        <item name="youSurfaceColor">@color/youSurfaceColorLight</item>
+        <item name="youSurfaceVariantColor">@color/youSurfaceVariantColorLight</item>
+        <item name="youTertiaryColor">@color/youTertiaryColorLight</item>
+        <item name="youTertiaryContainerColor">@color/youTertiaryContainerColorLight</item>
+    </style>
+    <style name="Base.V23.Theme.AppCompat" parent="@style/Base.V22.Theme.AppCompat">
+        <item name="actionBarItemBackground">?android:actionBarItemBackground</item>
+        <item name="actionMenuTextAppearance">?android:actionMenuTextAppearance</item>
+        <item name="actionMenuTextColor">?android:actionMenuTextColor</item>
+        <item name="actionOverflowButtonStyle">?android:actionOverflowButtonStyle</item>
+        <item name="controlBackground">@drawable/abc_control_background_material</item>
+        <item name="ratingBarStyleIndicator">?android:ratingBarStyleIndicator</item>
+        <item name="ratingBarStyleSmall">?android:ratingBarStyleSmall</item>
+    </style>
+    <style name="Base.V23.Theme.AppCompat.Light" parent="@style/Base.V22.Theme.AppCompat.Light">
+        <item name="actionBarItemBackground">?android:actionBarItemBackground</item>
+        <item name="actionMenuTextAppearance">?android:actionMenuTextAppearance</item>
+        <item name="actionMenuTextColor">?android:actionMenuTextColor</item>
+        <item name="actionOverflowButtonStyle">?android:actionOverflowButtonStyle</item>
+        <item name="controlBackground">@drawable/abc_control_background_material</item>
+        <item name="ratingBarStyleIndicator">?android:ratingBarStyleIndicator</item>
+        <item name="ratingBarStyleSmall">?android:ratingBarStyleSmall</item>
+    </style>
+</resources>

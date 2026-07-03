@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_list">
+        <item>Несортированный</item>
+        <item>По Алфавиту, По Возрастанию</item>
+        <item>По Алфавиту, По Убыванию</item>
+        <item>Дата, По Возрастанию</item>
+        <item>Дата, По Убыванию</item>
+        <item>Популярность, По Возрастанию</item>
+        <item>Популярность, По Убыванию</item>
+    </string-array>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/mainLay"
+    android:background="?youBackgroundColor"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        android:elevation="0.0dip"
+        app:elevation="0.0dip"
+        style="@style/YouTheme.MaterialToolbar" />
+    <View
+        android:id="@id/optionBallonAnchorView"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_below="@id/toolbar"
+        android:layout_alignParentEnd="true" />
+    <RelativeLayout
+        android:background="?youBackgroundColor"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="?actionBarSize"
+        android:layout_above="@id/mainBannerAdLay"
+        android:layout_centerHorizontal="true">
+        <fragment
+            android:name="androidx.navigation.fragment.NavHostFragment"
+            android:id="@id/nav_host"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_centerHorizontal="true"
+            app:defaultNavHost="true"
+            app:navGraph="@navigation/nav_graph" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/mainBannerAdLay"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_6sdp"
+        android:layout_marginRight="@dimen/_6sdp"
+        android:layout_marginBottom="@dimen/_6sdp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/_6sdp" />
+</RelativeLayout>

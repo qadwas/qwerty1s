@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_focused="false"
+        android:state_checked="true">
+        <shape
+            android:height="32.0dip"
+            android:width="52.0dip"
+            android:shape="rectangle">
+            <solid
+                android:color="?youPrimaryColor" />
+            <corners
+                android:radius="52.0dip" />
+        </shape>
+    </item>
+    <item
+        android:state_focused="true"
+        android:state_checked="true">
+        <shape
+            android:height="32.0dip"
+            android:width="52.0dip"
+            android:shape="rectangle">
+            <solid
+                android:color="?youPrimaryColor" />
+            <corners
+                android:radius="52.0dip" />
+            <stroke
+                android:width="2.0dip"
+                android:color="?youSurfaceVariantColor" />
+        </shape>
+    </item>
+    <item
+        android:state_focused="false"
+        android:state_checked="false">
+        <shape
+            android:height="32.0dip"
+            android:width="52.0dip"
+            android:shape="rectangle">
+            <solid
+                android:color="?youSurfaceVariantColor" />
+            <stroke
+                android:width="2.0dip"
+                android:color="?youOutlineColor" />
+            <corners
+                android:radius="52.0dip" />
+        </shape>
+    </item>
+    <item
+        android:state_focused="true"
+        android:state_checked="false">
+        <shape
+            android:height="32.0dip"
+            android:width="52.0dip"
+            android:shape="rectangle">
+            <solid
+                android:color="?youSurfaceVariantColor" />
+            <stroke
+                android:width="2.0dip"
+                android:color="?youOnBackgroundColor" />
+            <corners
+                android:radius="52.0dip" />
+        </shape>
+    </item>
+</selector>

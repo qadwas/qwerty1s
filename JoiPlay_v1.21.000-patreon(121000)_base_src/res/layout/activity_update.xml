@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?youBackgroundColor"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_margin="@dimen/_6sdp"
+        android:layout_centerHorizontal="true">
+        <ImageView
+            android:id="@id/update_activity_icon_imageview"
+            android:layout_width="@dimen/_64sdp"
+            android:layout_height="@dimen/_64sdp"
+            android:layout_marginLeft="@dimen/_32sdp"
+            android:layout_marginTop="@dimen/_32sdp"
+            android:layout_marginRight="@dimen/_32sdp"
+            android:layout_marginBottom="@dimen/_26sdp"
+            android:scaleType="centerInside"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:contentDescription="TODO" />
+        <com.google.android.material.textview.MaterialTextView
+            android:textSize="@dimen/_14sdp"
+            android:textColor="?youOnBackgroundColor"
+            android:id="@id/update_activity_message_textview"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_6sdp"
+            android:layout_below="@id/update_activity_icon_imageview"
+            android:textAlignment="center" />
+        <com.google.android.material.textview.MaterialTextView
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold"
+            android:textColor="?youOnBackgroundColor"
+            android:id="@id/update_activity_changelog_title_textview"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_6sdp"
+            android:layout_marginTop="@dimen/_24sdp"
+            android:layout_marginRight="@dimen/_6sdp"
+            android:text="@string/app_update_changelog"
+            android:layout_below="@id/update_activity_message_textview" />
+        <ScrollView
+            android:id="@id/update_activity_scrollview"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_6sdp"
+            android:layout_marginRight="@dimen/_6sdp"
+            android:layout_marginBottom="@dimen/_6sdp"
+            android:layout_above="@id/update_activity_button_bar"
+            android:layout_below="@id/update_activity_changelog_title_textview">
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <com.google.android.material.textview.MaterialTextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="?youOnBackgroundColor"
+                    android:id="@id/update_activity_changelog_content_textview"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/_6sdp" />
+            </RelativeLayout>
+        </ScrollView>
+        <RelativeLayout
+            android:id="@id/update_activity_button_bar"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_6sdp"
+            android:layout_marginRight="@dimen/_12sdp"
+            android:layout_marginBottom="@dimen/_6sdp"
+            android:layout_alignParentBottom="true">
+            <com.google.android.material.button.MaterialButton
+                android:textColor="?youOnPrimaryColor"
+                android:id="@id/update_activity_download_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/download"
+                android:layout_alignParentEnd="true"
+                android:backgroundTint="?youPrimaryColor"
+                style="@style/Widget.Material3.Button" />
+            <com.google.android.material.button.MaterialButton
+                android:textColor="?youOnPrimaryColor"
+                android:id="@id/update_activity_cancel_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cancel"
+                android:layout_alignParentStart="true"
+                android:backgroundTint="?youPrimaryColor"
+                style="@style/Widget.Material3.Button" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

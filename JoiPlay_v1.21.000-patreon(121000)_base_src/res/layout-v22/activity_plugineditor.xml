@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?youBackgroundColor"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@id/pluginToolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        android:elevation="0.0dip"
+        app:title="@string/app_name"
+        style="@style/YouTheme.MaterialToolbar" />
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginLeft="@dimen/_6sdp"
+        android:layout_marginTop="?actionBarSize"
+        android:layout_marginRight="@dimen/_6sdp"
+        android:layout_marginBottom="@dimen/_6sdp"
+        android:layout_above="@id/pluginToolLay"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/_6sdp">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/pluginList"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/pluginToolLay"
+        android:background="?youBackgroundColor"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_6sdp"
+        android:layout_marginRight="@dimen/_6sdp"
+        android:layout_marginBottom="@dimen/_6sdp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/_6sdp">
+        <com.google.android.material.button.MaterialButton
+            android:textSize="@dimen/_10sdp"
+            android:id="@id/pluginCloseButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_5sdp"
+            android:text="@string/close"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            style="@style/Widget.Material3.Button" />
+        <com.google.android.material.button.MaterialButton
+            android:textSize="@dimen/_10sdp"
+            android:id="@id/pluginSaveButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_5sdp"
+            android:text="@string/save"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            style="@style/Widget.Material3.Button" />
+    </RelativeLayout>
+</RelativeLayout>

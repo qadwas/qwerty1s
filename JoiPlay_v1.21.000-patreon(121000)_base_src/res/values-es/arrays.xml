@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_list">
+        <item>Sin ordenar</item>
+        <item>Alfabéticamente, Ascendente</item>
+        <item>Alfabéticamente, Descendente</item>
+        <item>Fecha, Ascendente</item>
+        <item>Fecha, Descendente</item>
+        <item>Popularidad, Ascendente</item>
+        <item>Popularidad, Descendente</item>
+    </string-array>
+</resources>
